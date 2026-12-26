@@ -2,9 +2,7 @@
 
 This light theme pairs the Rosé Pine Dawn palette with four Pristine wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Rosarium, Porphyry, Adagio, Rosefjord](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Rosarium, Porphyry, Adagio, Rosefjord](screenshots/gallery.webp)
 
 ## Install
 
